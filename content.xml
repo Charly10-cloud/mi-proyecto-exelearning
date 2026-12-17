@@ -1,0 +1,3448 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261217163000M0BF9M</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202612171630003B5K07</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Taller de Photoshop: edición de escenas, fotomontaje y retoque de retratos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Carlos Meza, Lenin Moreta</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Guía paso a paso del Taller de Photoshop de la asignatura Diseño Gráfico (UCE).</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1797545762838</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>footer</key>
+    <value>&lt;footer class=&quot;exe-footer&quot;&gt;&lt;p&gt;Taller de Photoshop · Diseño Gráfico · Universidad Central del Ecuador&lt;/p&gt;&lt;p&gt;Creadores: Carlos Meza y Lenin Moreta · 2026&lt;/p&gt;&lt;/footer&gt;</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>20261217163000CL7KGB</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Carátula</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Carátula</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Carátula</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Carátula</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20261217163000CL7KGB</odePageId>
+      <odeBlockId>20261217163000L72NRS</odeBlockId>
+      <blockName>Carátula</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000CL7KGB</odePageId>
+          <odeBlockId>20261217163000L72NRS</odeBlockId>
+          <odeIdeviceId>20261217163000J2ZE9Q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><div style="text-align:center">
+<p style="font-size:1.25em;margin-bottom:2px"><strong>UNIVERSIDAD CENTRAL DEL ECUADOR</strong></p>
+<p style="margin:2px 0">Facultad de Filosofía, Letras y Ciencias de la Educación</p>
+<p style="margin:2px 0 18px">Carrera de Pedagogía de las Ciencias Experimentales de la Informática</p>
+<p style="margin-top:18px;margin-bottom:4px">Asignatura: <strong>Diseño Gráfico</strong></p>
+<p style="font-size:1.6em;margin:10px 0 4px"><strong>Taller de Photoshop</strong></p>
+<p style="font-size:1.2em;margin:0 0 6px">Edición de escenas, fotomontaje y retoque de retratos</p>
+<p style="margin:0 0 22px"><em>Guía paso a paso</em></p>
+<p style="margin-bottom:4px"><strong>Creadores:</strong></p>
+<p style="margin:2px 0">Carlos Meza</p>
+<p style="margin:2px 0 22px">Lenin Moreta</p>
+<p>Quito, diciembre de 2026</p>
+</div><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000J2ZE9Q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"text-align:center\">\n<p style=\"font-size:1.25em;margin-bottom:2px\"><strong>UNIVERSIDAD CENTRAL DEL ECUADOR</strong></p>\n<p style=\"margin:2px 0\">Facultad de Filosofía, Letras y Ciencias de la Educación</p>\n<p style=\"margin:2px 0 18px\">Carrera de Pedagogía de las Ciencias Experimentales de la Informática</p>\n<p style=\"margin-top:18px;margin-bottom:4px\">Asignatura: <strong>Diseño Gráfico</strong></p>\n<p style=\"font-size:1.6em;margin:10px 0 4px\"><strong>Taller de Photoshop</strong></p>\n<p style=\"font-size:1.2em;margin:0 0 6px\">Edición de escenas, fotomontaje y retoque de retratos</p>\n<p style=\"margin:0 0 22px\"><em>Guía paso a paso</em></p>\n<p style=\"margin-bottom:4px\"><strong>Creadores:</strong></p>\n<p style=\"margin:2px 0\">Carlos Meza</p>\n<p style=\"margin:2px 0 22px\">Lenin Moreta</p>\n<p>Quito, diciembre de 2026</p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20261217163000VSGW4Z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Parte 1. Transforma las escenas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Parte 1. Transforma las escenas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Parte 1. Transforma las escenas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Parte 1. Transforma las escenas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20261217163000VSGW4Z</odePageId>
+      <odeBlockId>20261217163000EPJ0DQ</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000VSGW4Z</odePageId>
+          <odeBlockId>20261217163000EPJ0DQ</odeBlockId>
+          <odeIdeviceId>20261217163000MXWCOD</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta parte se trabaja con seis escenas entregadas por el docente. En cada una hay que <strong>retirar</strong>, <strong>mover</strong> o <strong>duplicar</strong> elementos y dejar el fondo continuo, sin rastros de la edición.</p>
+<table style="border-collapse: collapse; width: 100%;">
+<thead>
+<tr>
+<th style="border: 1px solid #444; padding: 6px; background: #e9e9e9; text-align: left;">Ejercicio</th>
+<th style="border: 1px solid #444; padding: 6px; background: #e9e9e9; text-align: left;">Acción principal</th>
+<th style="border: 1px solid #444; padding: 6px; background: #e9e9e9; text-align: left;">Herramientas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">1. Rebaño</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Retirar una oveja y su sombra</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Rellenar según el contenido · Tampón de clonar</td>
+</tr>
+<tr>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">2. Peces de coral</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Retirar un pez pequeño</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Parche · Rellenar según el contenido</td>
+</tr>
+<tr>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">3. Peces payaso</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Añadir dos peces</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Selección · Máscara de capa · Transformación libre</td>
+</tr>
+<tr>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">4. Globos aerostáticos</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Eliminar, mover y copiar globos</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Rellenar según el contenido · Movimiento con detección de contenido · Duplicar capa</td>
+</tr>
+<tr>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">5. Jirafas</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Eliminar y añadir jirafas</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Rellenar según el contenido · Tampón · Máscara · Transformación libre</td>
+</tr>
+<tr>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">6. Grulla</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Duplicar el ave sobre la rama</td>
+<td style="border: 1px solid #444; padding: 6px; vertical-align: top;">Selección · Máscara de capa · Transformación libre</td>
+</tr>
+</tbody>
+</table>
+<div style="border-left: 4px solid #222; background: #f4f4f4; padding: 10px 14px; margin: 12px 0;">
+<p style="margin: 0;"><br /></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000MXWCOD","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta parte se trabaja con seis escenas entregadas por el docente. En cada una hay que <strong>retirar</strong>, <strong>mover</strong> o <strong>duplicar</strong> elementos y dejar el fondo continuo, sin rastros de la edición.</p>\n<table style=\"border-collapse: collapse; width: 100%;\">\n<thead>\n<tr>\n<th style=\"border: 1px solid #444; padding: 6px; background: #e9e9e9; text-align: left;\">Ejercicio</th>\n<th style=\"border: 1px solid #444; padding: 6px; background: #e9e9e9; text-align: left;\">Acción principal</th>\n<th style=\"border: 1px solid #444; padding: 6px; background: #e9e9e9; text-align: left;\">Herramientas</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">1. Rebaño</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Retirar una oveja y su sombra</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Rellenar según el contenido · Tampón de clonar</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">2. Peces de coral</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Retirar un pez pequeño</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Parche · Rellenar según el contenido</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">3. Peces payaso</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Añadir dos peces</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Selección · Máscara de capa · Transformación libre</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">4. Globos aerostáticos</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Eliminar, mover y copiar globos</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Rellenar según el contenido · Movimiento con detección de contenido · Duplicar capa</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">5. Jirafas</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Eliminar y añadir jirafas</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Rellenar según el contenido · Tampón · Máscara · Transformación libre</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">6. Grulla</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Duplicar el ave sobre la rama</td>\n<td style=\"border: 1px solid #444; padding: 6px; vertical-align: top;\">Selección · Máscara de capa · Transformación libre</td>\n</tr>\n</tbody>\n</table>\n<div style=\"border-left: 4px solid #222; background: #f4f4f4; padding: 10px 14px; margin: 12px 0;\">\n<p style=\"margin: 0;\"><br /></p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20261217163000O83YLL</odePageId>
+  <odeParentPageId>20261217163000VSGW4Z</odeParentPageId>
+  <pageName>1. Rebaño</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Rebaño</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Rebaño</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Rebaño</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20261217163000O83YLL</odePageId>
+      <odeBlockId>20261217163000OB1UIA</odeBlockId>
+      <blockName>Consigna</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000O83YLL</odePageId>
+          <odeBlockId>20261217163000OB1UIA</odeBlockId>
+          <odeIdeviceId>20261217163000USKZTH</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Retira la oveja separada del grupo, a la derecha. Reconstruye el césped y corrige la sombra.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/rebano_original.jpg" alt="Imagen original" width="720" height="540" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Imagen original</em></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000USKZTH","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Retira la oveja separada del grupo, a la derecha. Reconstruye el césped y corrige la sombra.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/rebano_original.jpg\" alt=\"Imagen original\" width=\"720\" height=\"540\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Imagen original</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000O83YLL</odePageId>
+      <odeBlockId>20261217163000QRU3ET</odeBlockId>
+      <blockName>Paso 1. Seleccionar la oveja</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000O83YLL</odePageId>
+          <odeBlockId>20261217163000QRU3ET</odeBlockId>
+          <odeIdeviceId>202612171630009HMUOQ</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Renombra el fondo como <em>Original</em> y duplícalo (Ctrl + J).</li><li>Con el <strong>Lazo (L)</strong> rodea la oveja y aplica Selección › Modificar › Expandir 8 px.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/rebano_p1_ps.jpg" alt="Paso 1: Seleccionar la oveja" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630009HMUOQ","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Renombra el fondo como <em>Original</em> y duplícalo (Ctrl + J).</li><li>Con el <strong>Lazo (L)</strong> rodea la oveja y aplica Selección › Modificar › Expandir 8 px.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/rebano_p1_ps.jpg\" alt=\"Paso 1: Seleccionar la oveja\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000O83YLL</odePageId>
+      <odeBlockId>20261217163000LX01RP</odeBlockId>
+      <blockName>Paso 2. Rellenar según el contenido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000O83YLL</odePageId>
+          <odeBlockId>20261217163000LX01RP</odeBlockId>
+          <odeIdeviceId>202612171630008AQM8G</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Edición › <strong>Rellenar según el contenido</strong>; deja solo césped en el área de muestreo. Salida: nueva capa.</li><li>Observa el recuadro: queda una sombra residual.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/rebano_p2_ps.jpg" alt="Paso 2: Rellenar según el contenido" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630008AQM8G","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Edición › <strong>Rellenar según el contenido</strong>; deja solo césped en el área de muestreo. Salida: nueva capa.</li><li>Observa el recuadro: queda una sombra residual.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/rebano_p2_ps.jpg\" alt=\"Paso 2: Rellenar según el contenido\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000O83YLL</odePageId>
+      <odeBlockId>20261217163000YZD210</odeBlockId>
+      <blockName>Paso 3. Corregir la sombra con Tampón de clonar</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000O83YLL</odePageId>
+          <odeBlockId>20261217163000YZD210</odeBlockId>
+          <odeIdeviceId>20261217163000N136DO</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>En una capa vacía usa el <strong>Tampón de clonar (S)</strong>, <em>Muestra: Actual y por debajo</em>.</li><li>Alt + clic en césped limpio a la misma altura y pinta sobre la sombra.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/rebano_p3_ps.jpg" alt="Paso 3: Corregir la sombra con Tampón de clonar" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000N136DO","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>En una capa vacía usa el <strong>Tampón de clonar (S)</strong>, <em>Muestra: Actual y por debajo</em>.</li><li>Alt + clic en césped limpio a la misma altura y pinta sobre la sombra.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/rebano_p3_ps.jpg\" alt=\"Paso 3: Corregir la sombra con Tampón de clonar\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000O83YLL</odePageId>
+      <odeBlockId>202612171630004HKTN1</odeBlockId>
+      <blockName>Evidencia antes y después</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000O83YLL</odePageId>
+          <odeBlockId>202612171630004HKTN1</odeBlockId>
+          <odeIdeviceId>20261217163000IFWT17</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Lámina final. Herramienta principal: <strong>Rellenar según el contenido + Tampón de clonar</strong>.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/rebano_evidencia.jpg" alt="Evidencia antes y después" width="900" height="432" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000IFWT17","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lámina final. Herramienta principal: <strong>Rellenar según el contenido + Tampón de clonar</strong>.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/rebano_evidencia.jpg\" alt=\"Evidencia antes y después\" width=\"900\" height=\"432\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20261217163000KMXO1I</odePageId>
+  <odeParentPageId>20261217163000VSGW4Z</odeParentPageId>
+  <pageName>2. Peces de coral</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Peces de coral</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Peces de coral</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Peces de coral</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20261217163000KMXO1I</odePageId>
+      <odeBlockId>20261217163000NAC87E</odeBlockId>
+      <blockName>Consigna</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000KMXO1I</odePageId>
+          <odeBlockId>20261217163000NAC87E</odeBlockId>
+          <odeIdeviceId>2026121716300034RO7W</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Retira un pez pequeño rodeado de agua y conserva la transición de azul a verde.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/peces_coral_original.jpg" alt="Imagen original" width="300" height="450" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Imagen original</em></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"2026121716300034RO7W","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Retira un pez pequeño rodeado de agua y conserva la transición de azul a verde.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/peces_coral_original.jpg\" alt=\"Imagen original\" width=\"300\" height=\"450\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Imagen original</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000KMXO1I</odePageId>
+      <odeBlockId>20261217163000JY9TIN</odeBlockId>
+      <blockName>Paso 1. Seleccionar con el Parche</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000KMXO1I</odePageId>
+          <odeBlockId>20261217163000JY9TIN</odeBlockId>
+          <odeIdeviceId>20261217163000WIZH9G</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Crea una capa vacía. Elige el <strong>Parche (J)</strong>: <em>Según el contenido</em> y <em>Muestrear todas las capas</em>.</li><li>Dibuja un contorno alrededor del pez pequeño con margen de agua.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/coral_p1_ps.jpg" alt="Paso 1: Seleccionar con el Parche" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000WIZH9G","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Crea una capa vacía. Elige el <strong>Parche (J)</strong>: <em>Según el contenido</em> y <em>Muestrear todas las capas</em>.</li><li>Dibuja un contorno alrededor del pez pequeño con margen de agua.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/coral_p1_ps.jpg\" alt=\"Paso 1: Seleccionar con el Parche\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000KMXO1I</odePageId>
+      <odeBlockId>20261217163000520OR7</odeBlockId>
+      <blockName>Paso 2. Arrastrar a agua limpia</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000KMXO1I</odePageId>
+          <odeBlockId>20261217163000520OR7</odeBlockId>
+          <odeIdeviceId>202612171630008R9UHP</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Arrastra la selección hacia agua limpia cercana (recuadro celeste) para que el tono coincida.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/coral_p2_ps.jpg" alt="Paso 2: Arrastrar a agua limpia" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630008R9UHP","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Arrastra la selección hacia agua limpia cercana (recuadro celeste) para que el tono coincida.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/coral_p2_ps.jpg\" alt=\"Paso 2: Arrastrar a agua limpia\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000KMXO1I</odePageId>
+      <odeBlockId>20261217163000D7M953</odeBlockId>
+      <blockName>Paso 3. Revisar el resultado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000KMXO1I</odePageId>
+          <odeBlockId>20261217163000D7M953</odeBlockId>
+          <odeIdeviceId>202612171630002YLX6C</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Ctrl + D y revisa al 100 % (Ctrl + 1) que el degradado siga continuo.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/coral_p3_ps.jpg" alt="Paso 3: Revisar el resultado" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630002YLX6C","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Ctrl + D y revisa al 100 % (Ctrl + 1) que el degradado siga continuo.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/coral_p3_ps.jpg\" alt=\"Paso 3: Revisar el resultado\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000KMXO1I</odePageId>
+      <odeBlockId>202612171630007FXEVA</odeBlockId>
+      <blockName>Evidencia antes y después</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000KMXO1I</odePageId>
+          <odeBlockId>202612171630007FXEVA</odeBlockId>
+          <odeIdeviceId>20261217163000K39R3N</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Lámina final. Herramienta principal: <strong>Parche</strong>.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/coral_evidencia.jpg" alt="Evidencia antes y después" width="764" height="700" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000K39R3N","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lámina final. Herramienta principal: <strong>Parche</strong>.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/coral_evidencia.jpg\" alt=\"Evidencia antes y después\" width=\"764\" height=\"700\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>202612171630001JBOAO</odePageId>
+  <odeParentPageId>20261217163000VSGW4Z</odeParentPageId>
+  <pageName>3. Peces payaso</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Peces payaso</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Peces payaso</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Peces payaso</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>202612171630001JBOAO</odePageId>
+      <odeBlockId>20261217163000Z60CRA</odeBlockId>
+      <blockName>Consigna</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630001JBOAO</odePageId>
+          <odeBlockId>20261217163000Z60CRA</odeBlockId>
+          <odeIdeviceId>202612171630001AO3FA</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Añade dos peces a partir de los existentes; uno más pequeño para que parezca lejano. Conserva las aletas.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/peces_payaso_original.jpg" alt="Imagen original" width="400" height="601" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Imagen original</em></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630001AO3FA","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Añade dos peces a partir de los existentes; uno más pequeño para que parezca lejano. Conserva las aletas.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/peces_payaso_original.jpg\" alt=\"Imagen original\" width=\"400\" height=\"601\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Imagen original</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>202612171630001JBOAO</odePageId>
+      <odeBlockId>202612171630003IKF5R</odeBlockId>
+      <blockName>Paso 1. Seleccionar el pez</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630001JBOAO</odePageId>
+          <odeBlockId>202612171630003IKF5R</odeBlockId>
+          <odeIdeviceId>202612171630007EP4SD</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li><strong>Selección rápida (W)</strong> sobre un pez nítido.</li><li><em>Seleccionar y aplicar máscara</em> › Perfeccionar borde en las aletas › Salida: nueva capa con máscara.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/payaso_p1_ps.jpg" alt="Paso 1: Seleccionar el pez" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630007EP4SD","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li><strong>Selección rápida (W)</strong> sobre un pez nítido.</li><li><em>Seleccionar y aplicar máscara</em> › Perfeccionar borde en las aletas › Salida: nueva capa con máscara.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/payaso_p1_ps.jpg\" alt=\"Paso 1: Seleccionar el pez\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>202612171630001JBOAO</odePageId>
+      <odeBlockId>202612171630003OXTM0</odeBlockId>
+      <blockName>Paso 2. Copia 1</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630001JBOAO</odePageId>
+          <odeBlockId>202612171630003OXTM0</odeBlockId>
+          <odeIdeviceId>20261217163000SVI64Q</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Ctrl + J, Edición › Transformar › <strong>Voltear horizontal</strong> y muévela a un espacio libre (V).</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/payaso_p2_ps.jpg" alt="Paso 2: Copia 1" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000SVI64Q","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Ctrl + J, Edición › Transformar › <strong>Voltear horizontal</strong> y muévela a un espacio libre (V).</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/payaso_p2_ps.jpg\" alt=\"Paso 2: Copia 1\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>202612171630001JBOAO</odePageId>
+      <odeBlockId>202612171630009OUHZT</odeBlockId>
+      <blockName>Paso 3. Copia 2 más lejana</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630001JBOAO</odePageId>
+          <odeBlockId>202612171630009OUHZT</odeBlockId>
+          <odeIdeviceId>202612171630006M65Z6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Duplica otra vez, <strong>Ctrl + T</strong> al 55 % y colócala arriba.</li><li>Filtro › Desenfocar › Desenfoque gaussiano 1–2 px para dar profundidad.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/payaso_p3_ps.jpg" alt="Paso 3: Copia 2 más lejana" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630006M65Z6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Duplica otra vez, <strong>Ctrl + T</strong> al 55 % y colócala arriba.</li><li>Filtro › Desenfocar › Desenfoque gaussiano 1–2 px para dar profundidad.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/payaso_p3_ps.jpg\" alt=\"Paso 3: Copia 2 más lejana\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>202612171630001JBOAO</odePageId>
+      <odeBlockId>20261217163000FYWGU8</odeBlockId>
+      <blockName>Evidencia antes y después</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630001JBOAO</odePageId>
+          <odeBlockId>20261217163000FYWGU8</odeBlockId>
+          <odeIdeviceId>20261217163000816O0A</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Lámina final. Herramienta principal: <strong>Selección + máscara de capa + Transformación libre</strong>.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/payaso_evidencia.jpg" alt="Evidencia antes y después" width="764" height="700" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000816O0A","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lámina final. Herramienta principal: <strong>Selección + máscara de capa + Transformación libre</strong>.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/payaso_evidencia.jpg\" alt=\"Evidencia antes y después\" width=\"764\" height=\"700\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>202612171630006SFPPI</odePageId>
+  <odeParentPageId>20261217163000VSGW4Z</odeParentPageId>
+  <pageName>4. Globos aerostáticos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Globos aerostáticos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Globos aerostáticos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Globos aerostáticos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>202612171630006SFPPI</odePageId>
+      <odeBlockId>20261217163000JFDAV1</odeBlockId>
+      <blockName>Consigna</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630006SFPPI</odePageId>
+          <odeBlockId>20261217163000JFDAV1</odeBlockId>
+          <odeIdeviceId>20261217163000IEY3UF</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Elimina un globo aislado, mueve otro con Movimiento con detección de contenido y añade una copia de un tercero.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/globos_original.jpg" alt="Imagen original" width="400" height="500" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Imagen original</em></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000IEY3UF","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Elimina un globo aislado, mueve otro con Movimiento con detección de contenido y añade una copia de un tercero.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/globos_original.jpg\" alt=\"Imagen original\" width=\"400\" height=\"500\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Imagen original</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>202612171630006SFPPI</odePageId>
+      <odeBlockId>20261217163000DDS6LA</odeBlockId>
+      <blockName>Paso 1. Eliminar un globo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630006SFPPI</odePageId>
+          <odeBlockId>20261217163000DDS6LA</odeBlockId>
+          <odeIdeviceId>20261217163000JHJG3M</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Lazo alrededor del globo pequeño, Expandir 5 px y Edición › <strong>Rellenar según el contenido</strong>.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/globos_p1_ps.jpg" alt="Paso 1: Eliminar un globo" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000JHJG3M","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Lazo alrededor del globo pequeño, Expandir 5 px y Edición › <strong>Rellenar según el contenido</strong>.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/globos_p1_ps.jpg\" alt=\"Paso 1: Eliminar un globo\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>202612171630006SFPPI</odePageId>
+      <odeBlockId>20261217163000I90AK5</odeBlockId>
+      <blockName>Paso 2. Mover un globo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630006SFPPI</odePageId>
+          <odeBlockId>20261217163000I90AK5</odeBlockId>
+          <odeIdeviceId>20261217163000WUBK17</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Capa vacía + <strong>Movimiento con detección de contenido (J)</strong>, modo <em>Mover</em>, <em>Muestrear todas las capas</em>.</li><li>Rodea el globo y arrástralo al espacio libre; revisa el cielo de origen.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/globos_p2_ps.jpg" alt="Paso 2: Mover un globo" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000WUBK17","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Capa vacía + <strong>Movimiento con detección de contenido (J)</strong>, modo <em>Mover</em>, <em>Muestrear todas las capas</em>.</li><li>Rodea el globo y arrástralo al espacio libre; revisa el cielo de origen.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/globos_p2_ps.jpg\" alt=\"Paso 2: Mover un globo\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>202612171630006SFPPI</odePageId>
+      <odeBlockId>20261217163000IKAHOO</odeBlockId>
+      <blockName>Paso 3. Copiar un tercer globo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630006SFPPI</odePageId>
+          <odeBlockId>20261217163000IKAHOO</odeBlockId>
+          <odeIdeviceId>202612171630007BJTWT</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Selecciónalo, <strong>Ctrl + J</strong>, muévelo (V) y redúcelo con Ctrl + T.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/globos_p3_ps.jpg" alt="Paso 3: Copiar un tercer globo" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630007BJTWT","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Selecciónalo, <strong>Ctrl + J</strong>, muévelo (V) y redúcelo con Ctrl + T.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/globos_p3_ps.jpg\" alt=\"Paso 3: Copiar un tercer globo\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>202612171630006SFPPI</odePageId>
+      <odeBlockId>202612171630004DHSDQ</odeBlockId>
+      <blockName>Evidencia antes y después</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>202612171630006SFPPI</odePageId>
+          <odeBlockId>202612171630004DHSDQ</odeBlockId>
+          <odeIdeviceId>20261217163000T4LZA6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Lámina final. Herramienta principal: <strong>Rellenar según el contenido + Movimiento con detección de contenido + duplicar capa</strong>.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/globos_evidencia.jpg" alt="Evidencia antes y después" width="900" height="697" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000T4LZA6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lámina final. Herramienta principal: <strong>Rellenar según el contenido + Movimiento con detección de contenido + duplicar capa</strong>.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/globos_evidencia.jpg\" alt=\"Evidencia antes y después\" width=\"900\" height=\"697\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20261217163000K23GNO</odePageId>
+  <odeParentPageId>20261217163000VSGW4Z</odeParentPageId>
+  <pageName>5. Jirafa y Jirafa 2</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Jirafa y Jirafa 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Jirafa y Jirafa 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Jirafa y Jirafa 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20261217163000K23GNO</odePageId>
+      <odeBlockId>20261217163000K6HMPA</odeBlockId>
+      <blockName>Consigna</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000K23GNO</odePageId>
+          <odeBlockId>20261217163000K6HMPA</odeBlockId>
+          <odeIdeviceId>20261217163000X66O6E</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>En <em>Jirafa 2</em> elimina la jirafa y recupera el pastizal. Incorpora la jirafa de <em>Jirafa</em> y una segunda copia a distinta escala, fuera de la ubicación original.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/jirafa2_original.jpg" alt="Jirafa 2" width="360" height="270" style="max-width:100%;height:auto;margin:6px;" /> <img src="{{context_path}}/content/resources/jirafa_original.jpg" alt="Jirafa" width="360" height="270" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Izquierda: Jirafa 2 (fondo). Derecha: Jirafa (origen).</em></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000X66O6E","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En <em>Jirafa 2</em> elimina la jirafa y recupera el pastizal. Incorpora la jirafa de <em>Jirafa</em> y una segunda copia a distinta escala, fuera de la ubicación original.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/jirafa2_original.jpg\" alt=\"Jirafa 2\" width=\"360\" height=\"270\" style=\"max-width:100%;height:auto;margin:6px;\" /> <img src=\"{{context_path}}/content/resources/jirafa_original.jpg\" alt=\"Jirafa\" width=\"360\" height=\"270\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Izquierda: Jirafa 2 (fondo). Derecha: Jirafa (origen).</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000K23GNO</odePageId>
+      <odeBlockId>202612171630006IJARW</odeBlockId>
+      <blockName>Paso 1. Limpiar el pastizal de Jirafa 2</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000K23GNO</odePageId>
+          <odeBlockId>202612171630006IJARW</odeBlockId>
+          <odeIdeviceId>20261217163000B5NA1B</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Lazo + Expandir 10 px + <strong>Rellenar según el contenido</strong>.</li><li>Corrige la unión del pasto con los arbustos usando el <strong>Tampón de clonar</strong>.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/jirafas_p1_ps.jpg" alt="Paso 1: Limpiar el pastizal de Jirafa 2" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000B5NA1B","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Lazo + Expandir 10 px + <strong>Rellenar según el contenido</strong>.</li><li>Corrige la unión del pasto con los arbustos usando el <strong>Tampón de clonar</strong>.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/jirafas_p1_ps.jpg\" alt=\"Paso 1: Limpiar el pastizal de Jirafa 2\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000K23GNO</odePageId>
+      <odeBlockId>20261217163000JTASRR</odeBlockId>
+      <blockName>Paso 2. Recortar la jirafa</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000K23GNO</odePageId>
+          <odeBlockId>20261217163000JTASRR</odeBlockId>
+          <odeIdeviceId>20261217163000HWGLY4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>En <em>Jirafa</em>: Selección › <strong>Sujeto</strong>, Ctrl + C y pega en Jirafa 2 (Ctrl + V).</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/jirafas_p2_ps.jpg" alt="Paso 2: Recortar la jirafa" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000HWGLY4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>En <em>Jirafa</em>: Selección › <strong>Sujeto</strong>, Ctrl + C y pega en Jirafa 2 (Ctrl + V).</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/jirafas_p2_ps.jpg\" alt=\"Paso 2: Recortar la jirafa\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000K23GNO</odePageId>
+      <odeBlockId>20261217163000TVIA19</odeBlockId>
+      <blockName>Paso 3. Dos jirafas a distinta escala</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000K23GNO</odePageId>
+          <odeBlockId>20261217163000TVIA19</odeBlockId>
+          <odeIdeviceId>20261217163000WRWG4T</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li><strong>Máscara de capa</strong>: pinta negro en las patas para que el pasto las cubra.</li><li>Ctrl + J, Voltear horizontal y <strong>Ctrl + T</strong> al 50 % para la jirafa lejana.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/jirafas_p3_ps.jpg" alt="Paso 3: Dos jirafas a distinta escala" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000WRWG4T","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li><strong>Máscara de capa</strong>: pinta negro en las patas para que el pasto las cubra.</li><li>Ctrl + J, Voltear horizontal y <strong>Ctrl + T</strong> al 50 % para la jirafa lejana.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/jirafas_p3_ps.jpg\" alt=\"Paso 3: Dos jirafas a distinta escala\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000K23GNO</odePageId>
+      <odeBlockId>20261217163000WI4I32</odeBlockId>
+      <blockName>Evidencia antes y después</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000K23GNO</odePageId>
+          <odeBlockId>20261217163000WI4I32</odeBlockId>
+          <odeIdeviceId>20261217163000OYCOXB</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Lámina final. Herramienta principal: <strong>Rellenar según el contenido + Tampón + máscara de capa + Transformación libre</strong>.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/jirafas_evidencia.jpg" alt="Evidencia antes y después" width="900" height="432" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000OYCOXB","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lámina final. Herramienta principal: <strong>Rellenar según el contenido + Tampón + máscara de capa + Transformación libre</strong>.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/jirafas_evidencia.jpg\" alt=\"Evidencia antes y después\" width=\"900\" height=\"432\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>2026121716300028RDW4</odePageId>
+  <odeParentPageId>20261217163000VSGW4Z</odeParentPageId>
+  <pageName>6. Grulla</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Grulla</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Grulla</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. Grulla</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>2026121716300028RDW4</odePageId>
+      <odeBlockId>20261217163000OW810V</odeBlockId>
+      <blockName>Consigna</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>2026121716300028RDW4</odePageId>
+          <odeBlockId>20261217163000OW810V</odeBlockId>
+          <odeIdeviceId>20261217163000PR7ZRK</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Duplica el ave en otro tramo de la rama, ajusta el tamaño y deja que algunas hojas cubran la base.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/grulla_original.jpg" alt="Imagen original" width="400" height="591" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Imagen original</em></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000PR7ZRK","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Duplica el ave en otro tramo de la rama, ajusta el tamaño y deja que algunas hojas cubran la base.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/grulla_original.jpg\" alt=\"Imagen original\" width=\"400\" height=\"591\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Imagen original</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>2026121716300028RDW4</odePageId>
+      <odeBlockId>20261217163000O813Y4</odeBlockId>
+      <blockName>Paso 1. Seleccionar el ave</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>2026121716300028RDW4</odePageId>
+          <odeBlockId>20261217163000O813Y4</odeBlockId>
+          <odeIdeviceId>202612171630007NGJBU</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li><strong>Selección de objetos</strong> sobre el ave (incluye la pluma de la cabeza).</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/grulla_p1_ps.jpg" alt="Paso 1: Seleccionar el ave" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630007NGJBU","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li><strong>Selección de objetos</strong> sobre el ave (incluye la pluma de la cabeza).</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/grulla_p1_ps.jpg\" alt=\"Paso 1: Seleccionar el ave\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>2026121716300028RDW4</odePageId>
+      <odeBlockId>20261217163000MYR9Y4</odeBlockId>
+      <blockName>Paso 2. Copiar, mover y reducir</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>2026121716300028RDW4</odePageId>
+          <odeBlockId>20261217163000MYR9Y4</odeBlockId>
+          <odeIdeviceId>20261217163000B234SS</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Ctrl + J, Voltear horizontal, muévela sobre la rama y <strong>Ctrl + T</strong> al 80 %.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/grulla_p2_ps.jpg" alt="Paso 2: Copiar, mover y reducir" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000B234SS","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Ctrl + J, Voltear horizontal, muévela sobre la rama y <strong>Ctrl + T</strong> al 80 %.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/grulla_p2_ps.jpg\" alt=\"Paso 2: Copiar, mover y reducir\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>2026121716300028RDW4</odePageId>
+      <odeBlockId>202612171630006JZRRM</odeBlockId>
+      <blockName>Paso 3. Integrar con las hojas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>2026121716300028RDW4</odePageId>
+          <odeBlockId>202612171630006JZRRM</odeBlockId>
+          <odeIdeviceId>20261217163000WVNN2X</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Añade <strong>máscara de capa</strong> y pinta negro sobre la base donde hay hojas.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/grulla_p3_ps.jpg" alt="Paso 3: Integrar con las hojas" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000WVNN2X","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Añade <strong>máscara de capa</strong> y pinta negro sobre la base donde hay hojas.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/grulla_p3_ps.jpg\" alt=\"Paso 3: Integrar con las hojas\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>2026121716300028RDW4</odePageId>
+      <odeBlockId>20261217163000P47QCT</odeBlockId>
+      <blockName>Evidencia antes y después</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>2026121716300028RDW4</odePageId>
+          <odeBlockId>20261217163000P47QCT</odeBlockId>
+          <odeIdeviceId>20261217163000C0M0G1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Lámina final. Herramienta principal: <strong>Selección + máscara de capa + Transformación libre</strong>.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/grulla_evidencia.jpg" alt="Evidencia antes y después" width="774" height="700" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000C0M0G1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lámina final. Herramienta principal: <strong>Selección + máscara de capa + Transformación libre</strong>.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/grulla_evidencia.jpg\" alt=\"Evidencia antes y después\" width=\"774\" height=\"700\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20261217163000ZJJ6GQ</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Parte 2. Aparece en Ciudad del Cabo</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Parte 2. Aparece en Ciudad del Cabo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Parte 2. Aparece en Ciudad del Cabo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Parte 2. Aparece en Ciudad del Cabo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20261217163000ZJJ6GQ</odePageId>
+      <odeBlockId>202612171630000ECQ1X</odeBlockId>
+      <blockName>Consigna y fotografías</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000ZJJ6GQ</odePageId>
+          <odeBlockId>202612171630000ECQ1X</odeBlockId>
+          <odeIdeviceId>20261217163000SYTDLN</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Retira a la persona original e incorpórate con una foto de cuerpo entero, con escala, luz y sombra coherentes.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/ciudad_del_cabo_original.jpg" alt="Ciudad del Cabo original" width="720" height="490" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Escena original</em></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/persona1_original.jpg" alt="Foto de cuerpo entero, integrante 1" width="300" height="400" style="max-width:100%;height:auto;margin:6px;" /> <img src="{{context_path}}/content/resources/persona2_original.jpg" alt="Foto de cuerpo entero, integrante 2" width="300" height="400" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Nuestras fotografías de cuerpo entero (pies visibles).</em></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000SYTDLN","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Retira a la persona original e incorpórate con una foto de cuerpo entero, con escala, luz y sombra coherentes.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/ciudad_del_cabo_original.jpg\" alt=\"Ciudad del Cabo original\" width=\"720\" height=\"490\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Escena original</em></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/persona1_original.jpg\" alt=\"Foto de cuerpo entero, integrante 1\" width=\"300\" height=\"400\" style=\"max-width:100%;height:auto;margin:6px;\" /> <img src=\"{{context_path}}/content/resources/persona2_original.jpg\" alt=\"Foto de cuerpo entero, integrante 2\" width=\"300\" height=\"400\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Nuestras fotografías de cuerpo entero (pies visibles).</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000ZJJ6GQ</odePageId>
+      <odeBlockId>20261217163000XM67SU</odeBlockId>
+      <blockName>Paso 1. Retirar a la persona por zonas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000ZJJ6GQ</odePageId>
+          <odeBlockId>20261217163000XM67SU</odeBlockId>
+          <odeIdeviceId>20261217163000WDANPZ</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Lazo con margen + Expandir 14 px + <strong>Rellenar según el contenido</strong>.</li><li>Con el <strong>Tampón de clonar</strong> repara horizonte, olas y rocas.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/cabo_p1a_ps.jpg" alt="Paso 1: Retirar a la persona por zonas" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/cabo_p1b_ps.jpg" alt="Paso 1: Retirar a la persona por zonas" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000WDANPZ","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Lazo con margen + Expandir 14 px + <strong>Rellenar según el contenido</strong>.</li><li>Con el <strong>Tampón de clonar</strong> repara horizonte, olas y rocas.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/cabo_p1a_ps.jpg\" alt=\"Paso 1: Retirar a la persona por zonas\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/cabo_p1b_ps.jpg\" alt=\"Paso 1: Retirar a la persona por zonas\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000ZJJ6GQ</odePageId>
+      <odeBlockId>20261217163000HZ4FH4</odeBlockId>
+      <blockName>Paso 2. Colocar nuestra foto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000ZJJ6GQ</odePageId>
+          <odeBlockId>20261217163000HZ4FH4</odeBlockId>
+          <odeIdeviceId>20261217163000S14TJD</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Archivo › <strong>Colocar incrustado</strong>, Selección › Sujeto y <strong>máscara de capa</strong>.</li><li><strong>Ctrl + T</strong>: altura igual a la de la persona original y pies sobre la roca.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/cabo_persona1_p2_ps.jpg" alt="Paso 2: Colocar nuestra foto" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/cabo_persona2_p2_ps.jpg" alt="Paso 2: Colocar nuestra foto" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000S14TJD","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Archivo › <strong>Colocar incrustado</strong>, Selección › Sujeto y <strong>máscara de capa</strong>.</li><li><strong>Ctrl + T</strong>: altura igual a la de la persona original y pies sobre la roca.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/cabo_persona1_p2_ps.jpg\" alt=\"Paso 2: Colocar nuestra foto\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/cabo_persona2_p2_ps.jpg\" alt=\"Paso 2: Colocar nuestra foto\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000ZJJ6GQ</odePageId>
+      <odeBlockId>20261217163000EQCRXJ</odeBlockId>
+      <blockName>Paso 3. Luz, color y sombra</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000ZJJ6GQ</odePageId>
+          <odeBlockId>20261217163000EQCRXJ</odeBlockId>
+          <odeIdeviceId>202612171630002OZX7R</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li><strong>Curvas</strong> y <strong>Equilibrio de color</strong> como máscara de recorte (Ctrl + Alt + G): solo afectan a nuestra foto.</li><li>Capa <em>Sombra</em> debajo: pincel negro suave, modo <strong>Multiplicar</strong>, opacidad 50 %, Desenfoque gaussiano.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/cabo_persona1_p3_ps.jpg" alt="Paso 3: Luz, color y sombra" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/cabo_persona2_p3_ps.jpg" alt="Paso 3: Luz, color y sombra" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630002OZX7R","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li><strong>Curvas</strong> y <strong>Equilibrio de color</strong> como máscara de recorte (Ctrl + Alt + G): solo afectan a nuestra foto.</li><li>Capa <em>Sombra</em> debajo: pincel negro suave, modo <strong>Multiplicar</strong>, opacidad 50 %, Desenfoque gaussiano.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/cabo_persona1_p3_ps.jpg\" alt=\"Paso 3: Luz, color y sombra\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/cabo_persona2_p3_ps.jpg\" alt=\"Paso 3: Luz, color y sombra\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000ZJJ6GQ</odePageId>
+      <odeBlockId>202612171630002SY5PB</odeBlockId>
+      <blockName>Evidencia antes y después</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000ZJJ6GQ</odePageId>
+          <odeBlockId>202612171630002SY5PB</odeBlockId>
+          <odeIdeviceId>202612171630008XQ9AZ</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Cada lámina incluye la miniatura de la fotografía original.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/cabo_persona1_evidencia.jpg" alt="Evidencia fotomontaje integrante 1" width="900" height="355" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/cabo_persona2_evidencia.jpg" alt="Evidencia fotomontaje integrante 2" width="900" height="355" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630008XQ9AZ","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Cada lámina incluye la miniatura de la fotografía original.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/cabo_persona1_evidencia.jpg\" alt=\"Evidencia fotomontaje integrante 1\" width=\"900\" height=\"355\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/cabo_persona2_evidencia.jpg\" alt=\"Evidencia fotomontaje integrante 2\" width=\"900\" height=\"355\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20261217163000W4VEAJ</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Parte 3. Retoca dos retratos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Parte 3. Retoca dos retratos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Parte 3. Retoca dos retratos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Parte 3. Retoca dos retratos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20261217163000W4VEAJ</odePageId>
+      <odeBlockId>20261217163000BBG96F</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000W4VEAJ</odePageId>
+          <odeBlockId>20261217163000BBG96F</odeBlockId>
+          <odeIdeviceId>20261217163000RZAMME</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se realizan dos retoques: el <strong>retrato de práctica</strong> entregado por el docente y un <strong>retrato propio</strong>.</p>
+<div style="border-left: 4px solid #222; background: #f4f4f4; padding: 10px 14px; margin: 12px 0;">
+<p style="margin: 0;"><br /></p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000RZAMME","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se realizan dos retoques: el <strong>retrato de práctica</strong> entregado por el docente y un <strong>retrato propio</strong>.</p>\n<div style=\"border-left: 4px solid #222; background: #f4f4f4; padding: 10px 14px; margin: 12px 0;\">\n<p style=\"margin: 0;\"><br /></p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20261217163000MXDILX</odePageId>
+  <odeParentPageId>20261217163000W4VEAJ</odeParentPageId>
+  <pageName>Retrato de práctica</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Retrato de práctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Retrato de práctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Retrato de práctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20261217163000MXDILX</odePageId>
+      <odeBlockId>202612171630007LC3ZK</odeBlockId>
+      <blockName>Consigna</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000MXDILX</odePageId>
+          <odeBlockId>202612171630007LC3ZK</odeBlockId>
+          <odeIdeviceId>20261217163000FJVTLF</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Corrige manchas puntuales y suaviza las líneas marcadas, conservando la textura y la sonrisa.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/retrato_original.jpg" alt="Imagen original" width="720" height="474" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Imagen original</em></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000FJVTLF","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Corrige manchas puntuales y suaviza las líneas marcadas, conservando la textura y la sonrisa.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/retrato_original.jpg\" alt=\"Imagen original\" width=\"720\" height=\"474\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Imagen original</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000MXDILX</odePageId>
+      <odeBlockId>202612171630001K11S7</odeBlockId>
+      <blockName>Paso 1. Pincel corrector puntual</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000MXDILX</odePageId>
+          <odeBlockId>202612171630001K11S7</odeBlockId>
+          <odeIdeviceId>20261217163000HDXZTQ</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Capa vacía <em>Retoque</em>. <strong>Pincel corrector puntual (J)</strong>, <em>Según el contenido</em>, <em>Muestrear todas las capas</em>.</li><li>Un clic sobre cada mancha marcada.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/retrato_p1a_ps.jpg" alt="Paso 1: Pincel corrector puntual" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/retrato_p1b_ps.jpg" alt="Paso 1: Pincel corrector puntual" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000HDXZTQ","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Capa vacía <em>Retoque</em>. <strong>Pincel corrector puntual (J)</strong>, <em>Según el contenido</em>, <em>Muestrear todas las capas</em>.</li><li>Un clic sobre cada mancha marcada.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/retrato_p1a_ps.jpg\" alt=\"Paso 1: Pincel corrector puntual\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/retrato_p1b_ps.jpg\" alt=\"Paso 1: Pincel corrector puntual\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000MXDILX</odePageId>
+      <odeBlockId>20261217163000PZ9CIY</odeBlockId>
+      <blockName>Paso 2. Pincel corrector y opacidad</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000MXDILX</odePageId>
+          <odeBlockId>20261217163000PZ9CIY</odeBlockId>
+          <odeIdeviceId>202612171630001R007P</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li><strong>Pincel corrector</strong>: Alt + clic en piel cercana y pinta sobre las líneas de ojos y frente.</li><li>Baja la opacidad de la capa al 60 % para conservar la expresión.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/retrato_p2a_ps.jpg" alt="Paso 2: Pincel corrector y opacidad" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/retrato_p2b_ps.jpg" alt="Paso 2: Pincel corrector y opacidad" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630001R007P","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li><strong>Pincel corrector</strong>: Alt + clic en piel cercana y pinta sobre las líneas de ojos y frente.</li><li>Baja la opacidad de la capa al 60 % para conservar la expresión.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/retrato_p2a_ps.jpg\" alt=\"Paso 2: Pincel corrector y opacidad\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/retrato_p2b_ps.jpg\" alt=\"Paso 2: Pincel corrector y opacidad\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000MXDILX</odePageId>
+      <odeBlockId>202612171630008N9ZHC</odeBlockId>
+      <blockName>Evidencia antes y después</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000MXDILX</odePageId>
+          <odeBlockId>202612171630008N9ZHC</odeBlockId>
+          <odeIdeviceId>202612171630003UE23H</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Lámina general y acercamiento de la zona retocada.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/retrato_evidencia.jpg" alt="Evidencia retrato de práctica" width="900" height="382" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/retrato_zoom.jpg" alt="Acercamiento de la zona retocada" width="700" height="436" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630003UE23H","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lámina general y acercamiento de la zona retocada.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/retrato_evidencia.jpg\" alt=\"Evidencia retrato de práctica\" width=\"900\" height=\"382\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/retrato_zoom.jpg\" alt=\"Acercamiento de la zona retocada\" width=\"700\" height=\"436\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20261217163000862CKZ</odePageId>
+  <odeParentPageId>20261217163000W4VEAJ</odeParentPageId>
+  <pageName>Retrato propio</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Retrato propio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Retrato propio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Retrato propio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20261217163000862CKZ</odePageId>
+      <odeBlockId>20261217163000MNDYJA</odeBlockId>
+      <blockName>Consigna</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000862CKZ</odePageId>
+          <odeBlockId>20261217163000MNDYJA</odeBlockId>
+          <odeIdeviceId>20261217163000E7K06K</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Retrato de rostro con luz natural y expresión elegida. Retoque localizado de manchas temporales y brillos, y ajuste de Curvas para mejorar la luminosidad.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/retrato_propio_original.jpg" alt="Imagen original" width="420" height="560" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><em>Imagen original</em></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000E7K06K","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Retrato de rostro con luz natural y expresión elegida. Retoque localizado de manchas temporales y brillos, y ajuste de Curvas para mejorar la luminosidad.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/retrato_propio_original.jpg\" alt=\"Imagen original\" width=\"420\" height=\"560\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><em>Imagen original</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000862CKZ</odePageId>
+      <odeBlockId>20261217163000PVQ8BP</odeBlockId>
+      <blockName>Paso 1. Retoque localizado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000862CKZ</odePageId>
+          <odeBlockId>20261217163000PVQ8BP</odeBlockId>
+          <odeIdeviceId>20261217163000REYRWL</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Capa vacía <em>Retoque localizado</em>. <strong>Pincel corrector puntual (J)</strong>, <em>Según el contenido</em>, <em>Muestrear todas las capas</em>.</li><li>Un clic sobre cada granito o rojez marcada. No se tocan lunares ni rasgos propios.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/propio_p1a_ps.jpg" alt="Paso 1: Retoque localizado" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/propio_p1b_ps.jpg" alt="Paso 1: Retoque localizado" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000REYRWL","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Capa vacía <em>Retoque localizado</em>. <strong>Pincel corrector puntual (J)</strong>, <em>Según el contenido</em>, <em>Muestrear todas las capas</em>.</li><li>Un clic sobre cada granito o rojez marcada. No se tocan lunares ni rasgos propios.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/propio_p1a_ps.jpg\" alt=\"Paso 1: Retoque localizado\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/propio_p1b_ps.jpg\" alt=\"Paso 1: Retoque localizado\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000862CKZ</odePageId>
+      <odeBlockId>20261217163000NPE8CJ</odeBlockId>
+      <blockName>Paso 2. Reducir brillos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000862CKZ</odePageId>
+          <odeBlockId>20261217163000NPE8CJ</odeBlockId>
+          <odeIdeviceId>202612171630009CSW4V</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Capa vacía <em>Brillos</em>. <strong>Tampón de clonar</strong> en modo <em>Oscurecer</em> y opacidad 30 %.</li><li>Alt + clic en piel sin brillo y pasa suavemente por las zonas marcadas.</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/propio_p2_ps.jpg" alt="Paso 2: Reducir brillos" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202612171630009CSW4V","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Capa vacía <em>Brillos</em>. <strong>Tampón de clonar</strong> en modo <em>Oscurecer</em> y opacidad 30 %.</li><li>Alt + clic en piel sin brillo y pasa suavemente por las zonas marcadas.</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/propio_p2_ps.jpg\" alt=\"Paso 2: Reducir brillos\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000862CKZ</odePageId>
+      <odeBlockId>20261217163000JVEYIH</odeBlockId>
+      <blockName>Paso 3. Curvas para destacar la expresión</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000862CKZ</odePageId>
+          <odeBlockId>20261217163000JVEYIH</odeBlockId>
+          <odeIdeviceId>20261217163000K6ECHW</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><ol><li>Capa › Nueva capa de ajuste › <strong>Curvas</strong>: curva en «S» suave.</li><li>Pinta de negro en la máscara de Curvas sobre el fondo para que el ajuste se concentre en el rostro.</li><li>Compara al 100 % (Ctrl + 1) y a tamaño completo (Ctrl + 0).</li></ol>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/propio_p3_ps.jpg" alt="Paso 3: Curvas para destacar la expresión" width="900" height="615" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000K6ECHW","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ol><li>Capa › Nueva capa de ajuste › <strong>Curvas</strong>: curva en «S» suave.</li><li>Pinta de negro en la máscara de Curvas sobre el fondo para que el ajuste se concentre en el rostro.</li><li>Compara al 100 % (Ctrl + 1) y a tamaño completo (Ctrl + 0).</li></ol>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/propio_p3_ps.jpg\" alt=\"Paso 3: Curvas para destacar la expresión\" width=\"900\" height=\"615\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20261217163000862CKZ</odePageId>
+      <odeBlockId>20261217163000240EAB</odeBlockId>
+      <blockName>Evidencia antes y después</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20261217163000862CKZ</odePageId>
+          <odeBlockId>20261217163000240EAB</odeBlockId>
+          <odeIdeviceId>20261217163000CCFXJ8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+<div class="exe-text-activity">
+<div><p>Lámina general y acercamiento de la zona retocada.</p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/propio_evidencia.jpg" alt="Evidencia retrato propio" width="852" height="700" style="max-width:100%;height:auto;margin:6px;" /></p>
+<p style="text-align:center"><img src="{{context_path}}/content/resources/propio_zoom.jpg" alt="Acercamiento retrato propio" width="700" height="348" style="max-width:100%;height:auto;margin:6px;" /></p><p class="clearfix"></p></div>
+</div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20261217163000CCFXJ8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Lámina general y acercamiento de la zona retocada.</p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/propio_evidencia.jpg\" alt=\"Evidencia retrato propio\" width=\"852\" height=\"700\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>\n<p style=\"text-align:center\"><img src=\"{{context_path}}/content/resources/propio_zoom.jpg\" alt=\"Acercamiento retrato propio\" width=\"700\" height=\"348\" style=\"max-width:100%;height:auto;margin:6px;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
